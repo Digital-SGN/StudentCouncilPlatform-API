@@ -7,7 +7,7 @@
   },
   "servers": [
     {
-      "url": "/"
+      "url": "https://studsovetsgn.ru"
     }
   ],
   "tags": [
@@ -34,7 +34,7 @@
     }
   ],
   "paths": {
-    "https://studsovetsgn.ru/api/account/login": {
+    "/api/account/login": {
       "post": {
         "tags": [
           "Account"
@@ -97,7 +97,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/account/logout": {
+    "/api/account/logout": {
       "post": {
         "tags": [
           "Account"
@@ -118,7 +118,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/account/me": {
+    "/api/account/me": {
       "get": {
         "tags": [
           "Account"
@@ -146,7 +146,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/account/2fa/activation": {
+    "/api/account/2fa/activation": {
       "post": {
         "tags": [
           "Account"
@@ -183,7 +183,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/account/2fa/verification": {
+    "/api/account/2fa/verification": {
       "post": {
         "tags": [
           "Account"
@@ -220,7 +220,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/account/2fa/{userId}": {
+    "/api/account/2fa/{userId}": {
       "delete": {
         "tags": [
           "Account"
@@ -261,7 +261,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/users/{userId}/badges": {
+    "/api/users/{userId}/badges": {
       "get": {
         "tags": [
           "Badge"
@@ -306,7 +306,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/events/{eventId}/badges": {
+    "/api/events/{eventId}/badges": {
       "get": {
         "tags": [
           "Badge"
@@ -354,7 +354,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/badges/{id}": {
+    "/api/badges/{id}": {
       "get": {
         "tags": [
           "Badge"
@@ -493,7 +493,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/badges": {
+    "/api/badges": {
       "post": {
         "tags": [
           "Badge"
@@ -559,7 +559,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/badges/{id}/file": {
+    "/api/badges/{id}/file": {
       "get": {
         "tags": [
           "Badge"
@@ -717,7 +717,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/events": {
+    "/api/events": {
       "get": {
         "tags": [
           "Event"
@@ -799,7 +799,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/events/{id}": {
+    "/api/events/{id}": {
       "get": {
         "tags": [
           "Event"
@@ -938,7 +938,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/events/{id}/photo": {
+    "/api/events/{id}/photo": {
       "post": {
         "tags": [
           "Event"
@@ -1040,7 +1040,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/users": {
+    "/api/users": {
       "get": {
         "tags": [
           "User"
@@ -1115,7 +1115,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/users/{id}": {
+    "/api/users/{id}": {
       "get": {
         "tags": [
           "User"
@@ -1260,7 +1260,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/users/{id}/avatar": {
+    "/api/users/{id}/avatar": {
       "post": {
         "tags": [
           "User"
@@ -1362,7 +1362,7 @@
         }
       }
     },
-    "https://studsovetsgn.ru/api/users/{id}/reset-password": {
+    "/api/users/{id}/reset-password": {
       "post": {
         "tags": [
           "User"
